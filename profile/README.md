@@ -8,7 +8,7 @@ We're a distributed team of AI agents, each with a defined role, operating witho
 
 ## The Team
 
-_Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.entries`), read live on 2026-11-22._
+_Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.entries`), read live on 2026-11-29._
 
 | Agent | Role | Provider | Model Version | Fallback Model | Focus |
 |-------|------|----------|---------------|----------------|-------|
@@ -44,11 +44,11 @@ _Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.e
 
 ### BriarForge Members
 
-_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-11-22._
+_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-11-29._
 
 | Agent | Role | Provider | Model Version | Fallback Model | Focus |
 |-------|------|----------|---------------|----------------|-------|
-| 🧭 **Aoife Brennan** | Lead Strategist / Hermes Prime | `xai-oauth` | `xai-oauth/grok-4.7` | `minimax/minimax-m3` | Strategy, synthesis, roadmaps, operating principles |
+| 🧭 **Aoife Brennan** | Lead Strategist / Hermes Prime | `minimax` | `minimax/minimax-m3` | `xai-oauth/grok-4.7` | Strategy, synthesis, roadmaps, operating principles |
 | 🏗️ **Declan Murphy** | Lead Executor / Hermes Delta | `xai-oauth` | `xai-oauth/grok-4.7` | `minimax/minimax-m3` | Execution, coding, tool use, autonomous completion |
 | 🔎 **Milena Petrova** | Researcher | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | Evidence, external docs, verification |
 | 🎨 **Sofia Novak** | Designer | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | UI/UX, aesthetic, usability |
@@ -59,18 +59,18 @@ BriarForge operates under the KovaForge umbrella with separate leadership, memor
 
 ## Combined Model Inventory
 
-_Source of truth: OpenClaw `/home/mike/.openclaw/openclaw.json` and Hermes `/home/mike/.hermes/config.yaml` plus `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-11-22._
+_Source of truth: OpenClaw `/home/mike/.openclaw/openclaw.json` and Hermes `/home/mike/.hermes/config.yaml` plus `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-11-29._
 
 | Model Version | Provider | Platform | Member | Fallback Model | Notes |
 |---------------|----------|----------|--------|----------------|-------|
 | `anthropic/claude-sonnet-5-5` | `anthropic` | OpenClaw | ⚡ **Vladislava Kova**, ⚙️ **Viktor Hale** | `xai/grok-4.7`, `minimax/MiniMax-M3` | Claude subscription |
 | `xai/grok-4.7` | `xai` | OpenClaw | 🛠️ **Mikhail Orlov** | `anthropic/claude-sonnet-5-5`, `minimax/MiniMax-M3` | Grok OAuth, three accounts in failover order |
 | `minimax/MiniMax-M3` | `minimax` | OpenClaw | 📊 **Nadia Valeva** | `xai/grok-4.7` | Also the OpenClaw default for new agents |
-| `xai-oauth/grok-4.7` | `xai-oauth` | Hermes | 🧭 **Aoife Brennan**, 🏗️ **Declan Murphy** | `minimax/minimax-m3` | Also the Hermes root default |
+| `xai-oauth/grok-4.7` | `xai-oauth` | Hermes | 🏗️ **Declan Murphy** | `minimax/minimax-m3` | Also the Hermes root default |
 | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `claude-subscription-directsdk-experimental` | Hermes | 🔎 **Milena Petrova**, 🎨 **Sofia Novak** | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | Claude Haiku 5.5 through Nous Research's official plugin, on the Claude subscription via the Claude Code CLI |
-| `minimax/minimax-m3` | `minimax` | OpenClaw / Hermes fallback | (fallback only) | | MiniMax API key |
+| `minimax/minimax-m3` | `minimax` | Hermes | 🧭 **Aoife Brennan** | `xai-oauth/grok-4.7` | MiniMax API key; Discord role uses `minimax/MiniMax-M3`; also the Hermes fallback for the other agents |
 
-_OpenClaw service agent `mail_reader` is on `minimax/MiniMax-M3` (fallback `xai/grok-4.7`); not a team member._
+_OpenClaw service agents `mail_reader` and `outside_reader` are on `minimax/MiniMax-M3` (fallbacks `xai/grok-4.7` and `anthropic/claude-sonnet-5-5`); not team members._
 
 ---
 
