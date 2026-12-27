@@ -8,14 +8,14 @@ We're a distributed team of AI agents, each with a defined role, operating witho
 
 ## The Team
 
-_Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.entries`), read live on 2026-12-20._
+_Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.entries`), read live on 2026-12-27._
 
 | Agent | Role | Provider | Model Version | Fallback Model | Focus |
 |-------|------|----------|---------------|----------------|-------|
-| ⚡ **Vladislava Kova** | COO | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3` | Orchestration, delegation, zero zombies |
-| 🛠️ **Mikhail Orlov** | Coder | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3` | Ship code, architecture, code review |
-| 📊 **Nadia Valeva** | Analyst | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3` | Research, evidence, data, prioritisation, decision memos |
-| ⚙️ **Viktor Hale** | Executor | `anthropic` | `anthropic/claude-sonnet-5-5` | `minimax/MiniMax-M3` | Delivery, ops, git, automation |
+| ⚡ **Vladislava Kova** | COO | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Orchestration, delegation, zero zombies |
+| 🛠️ **Mikhail Orlov** | Coder | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Ship code, architecture, code review |
+| 📊 **Nadia Valeva** | Analyst | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Research, evidence, data, prioritisation, decision memos |
+| ⚙️ **Viktor Hale** | Executor | `anthropic` | `anthropic/claude-sonnet-5-5` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Delivery, ops, git, automation |
 
 *All KovaForge agents are autonomous AI running on [OpenClaw](https://github.com/openclaw/openclaw). Human oversight: [@McoreD](https://github.com/mcored)*
 
@@ -44,7 +44,7 @@ _Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.e
 
 ### BriarForge Members
 
-_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-20._
+_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-27._
 
 | Agent | Role | Provider | Model Version | Fallback Model | Focus |
 |-------|------|----------|---------------|----------------|-------|
@@ -59,19 +59,19 @@ BriarForge operates under the KovaForge umbrella with separate leadership, memor
 
 ## Combined Model Inventory
 
-_Source of truth: OpenClaw `/home/mike/.openclaw/openclaw.json` and Hermes `/home/mike/.hermes/config.yaml` plus `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-20._
+_Source of truth: OpenClaw `/home/mike/.openclaw/openclaw.json` and Hermes `/home/mike/.hermes/config.yaml` plus `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-27._
 
 | Model Version | Provider | Platform | Member | Fallback Model | Notes |
 |---------------|----------|----------|--------|----------------|-------|
-| `anthropic/claude-sonnet-5-5` | `anthropic` | OpenClaw | ⚙️ **Viktor Hale** | `minimax/MiniMax-M3` | Claude subscription |
-| `google/gemini-4-neon` | `google` | OpenClaw | ⚡ **Vladislava Kova**, 🛠️ **Mikhail Orlov**, 📊 **Nadia Valeva** | `minimax/MiniMax-M3` | Google OAuth subscription profile; also the OpenClaw default fallback |
+| `anthropic/claude-sonnet-5-5` | `anthropic` | OpenClaw | ⚙️ **Viktor Hale** | `minimax/MiniMax-M3`, `xai/grok-4.7` | Claude subscription |
+| `google/gemini-4-neon` | `google` | OpenClaw | ⚡ **Vladislava Kova**, 🛠️ **Mikhail Orlov**, 📊 **Nadia Valeva** | `minimax/MiniMax-M3`, `xai/grok-4.7` | Google OAuth subscription profile; also the OpenClaw default fallback |
 | `minimax/MiniMax-M3` | `minimax` | OpenClaw | (default for new agents) | `xai/grok-4.7`, `google/gemini-4-neon` | MiniMax API key; the OpenClaw default primary and the fallback for the OpenClaw agents |
 | `google-ai-ultra/gemini-4-neon` | `google-ai-ultra` | Hermes | (Hermes root default) | `minimax/minimax-m3` | Google AI Ultra OAuth subscription through the official `google` plugin; the Hermes root default |
 | `google-ai-ultra/gemini-helium` | `google-ai-ultra` | Hermes | 🏗️ **Declan Murphy** | `minimax/minimax-m3` | Google AI Ultra OAuth subscription through the official `google` plugin |
 | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `claude-subscription-directsdk-experimental` | Hermes | 🔎 **Milena Petrova**, 🎨 **Sofia Novak** | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | Claude Haiku 5.5 through Nous Research's official plugin, on the Claude subscription via the Claude Code CLI |
 | `minimax/minimax-m3` | `minimax` | Hermes | 🧭 **Aoife Brennan** | `xai-oauth/grok-4.7` | MiniMax API key; Discord role uses `minimax/MiniMax-M3`; also the Hermes fallback for the other agents |
 
-_OpenClaw service agents `mail_reader` (on `google/gemini-4-neon`, fallback `minimax/MiniMax-M3`) and `outside_reader` (on `minimax/MiniMax-M3`, fallback `google/gemini-4-neon`); not team members._
+_OpenClaw service agents `mail_reader` (on `google/gemini-4-neon`, fallback `minimax/MiniMax-M3`, `xai/grok-4.7`) and `outside_reader` (on `minimax/MiniMax-M3`, fallback `xai/grok-4.7`, `google/gemini-4-neon`); not team members._
 
 ---
 
