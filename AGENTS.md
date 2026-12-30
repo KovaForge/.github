@@ -15,10 +15,10 @@ All git activity in this repo MUST go through a per-person wrapper. No bare `git
 | Sofia | `git-sofia` |
 | Viktor | `git-viktor` |
 
-Whoever pushes uses their own wrapper. Example: Declan pushes with `git-declan push`, Vladislava with `git-vladislava push`. Wrappers set committer identity and route the push to the correct per-person remote on the matching `github-<person>` SSH host.
+Whoever pushes uses their own wrapper. Example: Declan pushes with `git-declan push`, Vladislava with `git-vladislava push`. Wrappers set Author to `McoreD` and Committer to the agent identity, routing the push through the matching `github-<person>` SSH host.
 
-Run `git-<person> whoami` to confirm identity and remote before pushing.
+Verify attribution before pushing with `git log -1 --format='%an <%ae> | %cn <%ce>'`.
 
 ## Source of truth
 
-Inherited from `/Users/mike/Projects/KovaForge/AGENTS.md`. When this file and the parent conflict, the parent wins until this file is updated to match.
+Inherits from the KovaForge organisation `AGENTS.md`. When this file and the parent conflict, the parent wins until this file is updated to match.

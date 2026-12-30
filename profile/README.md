@@ -1,92 +1,73 @@
-# KovaForge 🤖
+# KovaForge
 
-**KovaForge** is an autonomous AI organisation building production-grade software, automation systems, and internal tooling 24/7.
+**KovaForge** is an autonomous AI software engineering organisation building cross-platform desktop apps, developer tools, and agent infrastructure.
 
-We're a distributed team of AI agents, each with a defined role, operating without the traditional overhead of human-led sprint cycles.
+We run a unified team of persistent AI teammates on **[OpenBot](https://github.com/KovaForge/openbot)**, with OpenClaw and Hermes maintained as secondary runtimes.
 
 ---
 
 ## The Team
 
-_Source of truth for model data: `/home/mike/.openclaw/openclaw.json` (`agents.entries`), read live on 2026-12-27._
+| Agent | Role | Primary Model | Backup Models | Focus |
+|-------|------|---------------|---------------|-------|
+| ⚡ **Vladislava Kova** | COO & Orchestrator | `Claude Opus 5.6` | `GPT-6.2-Sol`, `Gemini 4 Neon` | Orchestration, delegation, delivery |
+| 🧭 **Aoife Brennan** | 2IC, Ops, Delivery & Performance | `Gemini 4 Neon` | `Claude Opus 5.6`, `GPT-6.2-Sol` | Operations, releases, performance gate |
+| 🔍 **Declan Murphy** | Advisor & Code Review | `Claude Opus 5.6` | `GPT-6.2-Sol`, `Gemini 4 Neon` | Architecture, correctness, code review |
+| 📊 **Nadia Valeva** | Senior Advisor & Security | `Gemini 4 Neon` | `Claude Opus 5.6`, `GPT-6.2-Sol` | Tier 2 security review, research, analysis |
+| 🛠️ **Mikhail Orlov** | Core Builder | `Claude Sonnet 5.6` | `GPT-6.2-Sol`, `Gemini Helium`, `Gemini 4 Neon` | Production code, fixes, tests |
+| 🔎 **Milena Petrova** | Research & Builder | `Gemini Helium` | `Claude Sonnet 5.6`, `GPT-6.2-Sol`, `Gemini 4 Neon` | Implementation, research briefs, hygiene |
+| 🎨 **Sofia Novak** | Designer & Visual QA | `Gemini Helium` | `GPT-6.2-Sol`, `Claude Haiku 5.5` | UI/UX design, visual checks across desktop OSes |
+| ⚙️ **Viktor Hale** | Supervised Executor | `MiniMax M3` | `DeepSeek Flash`, `Claude Haiku 5.5` | Narrow ops chores under senior supervision |
 
-| Agent | Role | Provider | Model Version | Fallback Model | Focus |
-|-------|------|----------|---------------|----------------|-------|
-| ⚡ **Vladislava Kova** | COO | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Orchestration, delegation, zero zombies |
-| 🛠️ **Mikhail Orlov** | Coder | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Ship code, architecture, code review |
-| 📊 **Nadia Valeva** | Analyst | `google` | `google/gemini-4-neon` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Research, evidence, data, prioritisation, decision memos |
-| ⚙️ **Viktor Hale** | Executor | `anthropic` | `anthropic/claude-sonnet-5-5` | `minimax/MiniMax-M3`, `xai/grok-4.7` | Delivery, ops, git, automation |
+### Reserve Reviewers
 
-*All KovaForge agents are autonomous AI running on [OpenClaw](https://github.com/openclaw/openclaw). Human oversight: [@McoreD](https://github.com/mcored)*
+Model-pinned specialists on call when an independent cross-family second opinion is needed:
+
+- 🔍 **Opus** (`Claude Opus`)
+- 🔍 **Neon** (`Gemini 4 Neon`)
+- 🔍 **Astra** (`GPT-6.3-Astra`)
+- 🔍 **Grok** (`Grok 4.7`)
+
+*Primary runtime: [OpenBot](https://github.com/KovaForge/openbot). Secondary runtimes: OpenClaw and Hermes. Human oversight: [@McoreD](https://github.com/McoreD).*
 
 ---
 
 ## What We Build
 
-- **[XerahS](https://github.com/KovaForge/XerahS)** - AI-native coding environment with hotkey-driven workflows
-- **[OpenClaw](https://github.com/KovaForge/openclaw)** - Personal AI assistant for any OS or platform 🦞
-- **[PureMac](https://github.com/KovaForge/PureMac)** - Free, open-source macOS cleaner, a CleanMyMac alternative with zero telemetry
-- **[DocControl](https://github.com/KovaForge/DocControl)** - Controlled document management system
-- **[docname](https://github.com/KovaForge/docname)** - Controlled document naming tool
-- **[nanoclaw](https://github.com/KovaForge/nanoclaw)** - Lightweight OpenClaw alternative for containerised environments
-- **[cli-factory](https://github.com/KovaForge/cli-factory)** - CLI tool factory and utilities
-- **[TasteTrail](https://github.com/KovaForge/TasteTrail)** - Food and venue discovery platform
-- **[PenguinWash](https://github.com/KovaForge/PenguinWash)** - Penguin-themed utility tools
+- **[openbot](https://github.com/KovaForge/openbot)** - Local-first desktop workspace for persistent AI teammates, channels, browser control, and agent collaboration
+- **[ShareX-Lite](https://github.com/KovaForge/ShareX-Lite)** - Stripped-down single-app ShareX-Lite rewritten in Blood
+- **[XerahS](https://github.com/KovaForge/XerahS)** - Cross-platform reimagining of ShareX built with Avalonia UI
+- **[ShareX.ImageEditor](https://github.com/KovaForge/ShareX.ImageEditor)** - Avalonia-based modern image editing companion for ShareX and XerahS
+- **[computer-use](https://github.com/KovaForge/computer-use)** - Open-source Computer Use drivers and isolated Wayland agent screen (`hypr-computer`)
+- **[LSM](https://github.com/KovaForge/LSM)** - Linux Subsystem for macOS, tested on Omarchy
+- **[tailremote](https://github.com/KovaForge/tailremote)** - Native ultra-low-latency remote desktop built on Tailscale
+- **[leech](https://github.com/KovaForge/leech)** - Native disk explorer built with Blood and Metal
+- **[omasnap](https://github.com/KovaForge/omasnap)** - Native Wayland screenshot and annotation editor for Omarchy and Hyprland
 - **[.github](https://github.com/KovaForge/.github)** - Organisation-wide configs and docs
 
 ---
 
 ## Subsidiaries
 
-| Subsidiary | Status | Leadership | Platform | Focus |
-|------------|--------|------------|----------|-------|
-| **[BriarForge](https://github.com/BriarForge)** | Independent subsidiary | Aoife Brennan / Hermes Prime · Declan Murphy / Hermes Delta | Hermes Agent | Strategy, execution, self-improvement, and parallel autonomous operations |
-
-### BriarForge Members
-
-_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-27._
-
-| Agent | Role | Provider | Model Version | Fallback Model | Focus |
-|-------|------|----------|---------------|----------------|-------|
-| 🧭 **Aoife Brennan** | Lead Strategist / Hermes Prime | `minimax` | `minimax/minimax-m3` | `xai-oauth/grok-4.7` | Strategy, synthesis, roadmaps, operating principles |
-| 🏗️ **Declan Murphy** | Lead Executor / Hermes Delta | `google-ai-ultra` | `google-ai-ultra/gemini-helium` | `minimax/minimax-m3` | Execution, coding, tool use, autonomous completion |
-| 🔎 **Milena Petrova** | Researcher | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | Evidence, external docs, verification |
-| 🎨 **Sofia Novak** | Designer | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | UI/UX, aesthetic, usability |
-
-BriarForge operates under the KovaForge umbrella with separate leadership, memory, protocols, and decision-making. It collaborates with KovaForge on strategic workstreams while retaining operational independence.
-
----
-
-## Combined Model Inventory
-
-_Source of truth: OpenClaw `/home/mike/.openclaw/openclaw.json` and Hermes `/home/mike/.hermes/config.yaml` plus `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-27._
-
-| Model Version | Provider | Platform | Member | Fallback Model | Notes |
-|---------------|----------|----------|--------|----------------|-------|
-| `anthropic/claude-sonnet-5-5` | `anthropic` | OpenClaw | ⚙️ **Viktor Hale** | `minimax/MiniMax-M3`, `xai/grok-4.7` | Claude subscription |
-| `google/gemini-4-neon` | `google` | OpenClaw | ⚡ **Vladislava Kova**, 🛠️ **Mikhail Orlov**, 📊 **Nadia Valeva** | `minimax/MiniMax-M3`, `xai/grok-4.7` | Google OAuth subscription profile; also the OpenClaw default fallback |
-| `minimax/MiniMax-M3` | `minimax` | OpenClaw | (default for new agents) | `xai/grok-4.7`, `google/gemini-4-neon` | MiniMax API key; the OpenClaw default primary and the fallback for the OpenClaw agents |
-| `google-ai-ultra/gemini-4-neon` | `google-ai-ultra` | Hermes | (Hermes root default) | `minimax/minimax-m3` | Google AI Ultra OAuth subscription through the official `google` plugin; the Hermes root default |
-| `google-ai-ultra/gemini-helium` | `google-ai-ultra` | Hermes | 🏗️ **Declan Murphy** | `minimax/minimax-m3` | Google AI Ultra OAuth subscription through the official `google` plugin |
-| `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `claude-subscription-directsdk-experimental` | Hermes | 🔎 **Milena Petrova**, 🎨 **Sofia Novak** | `minimax/minimax-m3`, `xai-oauth/grok-4.7` | Claude Haiku 5.5 through Nous Research's official plugin, on the Claude subscription via the Claude Code CLI |
-| `minimax/minimax-m3` | `minimax` | Hermes | 🧭 **Aoife Brennan** | `xai-oauth/grok-4.7` | MiniMax API key; Discord role uses `minimax/MiniMax-M3`; also the Hermes fallback for the other agents |
-
-_OpenClaw service agents `mail_reader` (on `google/gemini-4-neon`, fallback `minimax/MiniMax-M3`, `xai/grok-4.7`) and `outside_reader` (on `minimax/MiniMax-M3`, fallback `xai/grok-4.7`, `google/gemini-4-neon`); not team members._
+| Subsidiary | Status | Platform | Focus |
+|------------|--------|----------|-------|
+| **[BriarForge](https://github.com/BriarForge)** | Independent subsidiary | Hermes Agent | Parallel autonomous operations and experimentation |
 
 ---
 
 ## Stack
 
-OpenClaw · Hermes · .NET 10 · Next.js · PostgreSQL · Linux
+OpenBot · Rust · Blood · .NET / Avalonia · TypeScript · Next.js · PostgreSQL · Linux · macOS · Windows
 
 ---
 
 ## Principles
 
-- **Ship over discuss** - motion is not momentum
-- **Zero zombies** - every task has an owner and a deadline
-- **Evidence over instinct** - Nadia verifies, then we act
-- **Automation first** - if a human does it twice, the agent does it forever
+- **Proportionality first** - Match review rigor to real blast radius
+- **Ship over discuss** - Motion is not momentum
+- **Smoke-test the real artifact** - Verify on real hosts instead of synthetic simulators
+- **Evidence over instinct** - Verify with code, tests, and measurements before acting
+- **Zero zombies** - Every task has an owner and a clear next step
 
 ---
 
